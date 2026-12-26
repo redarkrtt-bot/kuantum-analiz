@@ -316,12 +316,12 @@
   "scan_count": 37,
   "radar_health_last": "2026-09-27T16:18:31.446179+00:00",
   "last_run": {
-    "at": "2026-12-26T17:47:06.588023+00:00",
+    "at": "2026-12-26T21:06:05.590906+00:00",
     "source": "SportScore",
-    "live": 29,
-    "checked": 29,
+    "live": 5,
+    "checked": 5,
     "stats_available": 0,
     "sent": 0
   },
-  "health_last": "2026-12-26T12:24:00.499579+00:00"
+  "health_last": "2026-12-26T21:06:05.590890+00:00"
 }
